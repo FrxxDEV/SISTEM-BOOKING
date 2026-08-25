@@ -1,0 +1,91 @@
+[
+  {
+    "id": "fld-001",
+    "name": "Lapangan 1 - Rumput Sintetis Pro",
+    "slug": "lapangan-1-rumput-sintetis-pro",
+    "type": "Rumput Sintetis Monofilament",
+    "dimensions": "26 x 16 Meter (Standar Nasional)",
+    "pricePerHour": 180000,
+    "peakPricePerHour": 220000,
+    "description": "Lapangan rumput sintetis lembut dengan bantalan karet rubber pad ramah lutut. Dilengkapi penerangan 8 titik floodlight LED 400W anti silau, papan skor digital, dan tribun penonton nyaman.",
+    "amenities": [
+      "Rumput Sintetis Premium 50mm",
+      "Penerangan LED Pro 400W",
+      "Papan Skor Digital",
+      "Tribun Penonton 50 Kursi",
+      "Ruang Ganti & Shower Panas",
+      "Bola & Rompi Gratis (2 Set)",
+      "Loker Kunci Pribadi"
+    ],
+    "image": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1518091043644-c1d4457512c6?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1529900245584-88480d5d70a5?w=800&auto=format&fit=crop&q=80"
+    ],
+    "openingHour": "07:00",
+    "closingHour": "24:00",
+    "isActive": true,
+    "rating": 4.9,
+    "totalReviews": 142
+  },
+  {
+    "id": "fld-002",
+    "name": "Lapangan 2 - Vinyl Interlocking Standar FIFA",
+    "slug": "lapangan-2-vinyl-interlocking-fifa",
+    "type": "Vinyl Interlocking Polimer",
+    "dimensions": "28 x 18 Meter (Standar FIFA)",
+    "pricePerHour": 200000,
+    "peakPricePerHour": 250000,
+    "description": "Lantai vinyl interlocking standar kompetisi internasional. Memiliki daya cengkeram sol sepatu maksimal dan pantulan bola presisi. Favorit tim pro dan turnamen resmi.",
+    "amenities": [
+      "Interlocking Flooring Standar FIFA",
+      "Garis Lapangan Resmi Futsal",
+      "Papan Skor LED Multifungsi",
+      "Tribun VIP 80 Kursi",
+      "Sound System Arena & Mic",
+      "Ruang Ganti Ber-AC & Shower",
+      "Bola FIFA Quality & Rompi"
+    ],
+    "image": "https://images.unsplash.com/photo-1529900245584-88480d5d70a5?w=800&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1529900245584-88480d5d70a5?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1518091043644-c1d4457512c6?w=800&auto=format&fit=crop&q=80"
+    ],
+    "openingHour": "07:00",
+    "closingHour": "24:00",
+    "isActive": true,
+    "rating": 4.8,
+    "totalReviews": 98
+  },
+  {
+    "id": "fld-003",
+    "name": "Lapangan 3 - Parquet Kayu Indoor",
+    "slug": "lapangan-3-parquet-kayu-indoor",
+    "type": "Parquet Kayu Solid Maple",
+    "dimensions": "25 x 15 Meter",
+    "pricePerHour": 160000,
+    "peakPricePerHour": 190000,
+    "description": "Lapangan indoor lantai kayu parket klasik berpelindung polyurethane premium. Aliran bola sangat cepat dan mulus, sangat cocok untuk latihan taktik passing dan kelincahan.",
+    "amenities": [
+      "Lantai Kayu Solid Maple",
+      "Sistem Sirkulasi Udara Exhaust",
+      "Penerangan High-Bay LED",
+      "Ruang Istirahat Tim",
+      "Free Dispenser Air Minum",
+      "Bola & Rompi Latihan",
+      "Loker & Shower"
+    ],
+    "image": "https://images.unsplash.com/photo-1518091043644-c1d4457512c6?w=800&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1518091043644-c1d4457512c6?w=800&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&auto=format&fit=crop&q=80"
+    ],
+    "openingHour": "07:00",
+    "closingHour": "23:00",
+    "isActive": true,
+    "rating": 4.7,
+    "totalReviews": 76
+  }
+]

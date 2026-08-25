@@ -1,0 +1,6 @@
+{
+  "name": "Arena Futsal Hub - Sistem Booking Lapangan",
+  "description": "Sistem reservasi dan manajemen lapangan futsal modern dengan kalender slot interaktif, tiket digital, dashboard pelanggan, dan panel manajemen admin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
