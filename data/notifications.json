@@ -1,1 +1,57 @@
-[]
+[
+  {
+    "userId": "usr-admin-01",
+    "targetRole": "admin",
+    "title": "📩 Pengingat H-2 Jam Terkirim",
+    "message": "Pengingat otomatis WhatsApp/Email telah terkirim ke Admin Arena Hub (081234567890) untuk jadwal Lapangan 1 - Rumput Sintetis Pro pukul 07:00 - 08:00.",
+    "type": "booking_reminder",
+    "bookingId": "BKG-20260825-927",
+    "id": "notif-mt8tniom-571",
+    "isRead": true,
+    "createdAt": "2026-08-25T15:30:33.430Z"
+  },
+  {
+    "userId": "usr-admin-01",
+    "targetRole": "customer",
+    "title": "⏰ Pengingat: Main Futsal 2 Jam Lagi!",
+    "message": "Halo Admin Arena Hub, pertandingan di Lapangan 1 - Rumput Sintetis Pro (07:00 - 08:00) akan dimulai dalam 2 jam. Jangan lupa bawa sepatu futsal & tiket QR Anda.",
+    "type": "booking_reminder",
+    "bookingId": "BKG-20260825-927",
+    "id": "notif-mt8tnioe-320",
+    "isRead": false,
+    "createdAt": "2026-08-25T15:30:33.422Z"
+  },
+  {
+    "userId": "usr-admin-01",
+    "targetRole": "customer",
+    "title": "Booking Disetujui! 🎉",
+    "message": "Pesanan #BKG-20260825-927 (Lapangan 1 - Rumput Sintetis Pro, 2026-08-25) telah diverifikasi & disetujui. Tiket QR aktif siap dipakai.",
+    "type": "booking_approved",
+    "bookingId": "BKG-20260825-927",
+    "id": "notif-mt8tn2g1-586",
+    "isRead": false,
+    "createdAt": "2026-08-25T15:30:12.385Z"
+  },
+  {
+    "userId": "usr-admin-01",
+    "targetRole": "customer",
+    "title": "Pesanan Booking Diterima 📋",
+    "message": "Booking #BKG-20260825-927 (Lapangan 1 - Rumput Sintetis Pro, 2026-08-25) berhasil diajukan. Kami sedang memverifikasi pembayaran Anda.",
+    "type": "booking_created",
+    "bookingId": "BKG-20260825-927",
+    "id": "notif-mt8tmd31-585",
+    "isRead": false,
+    "createdAt": "2026-08-25T15:29:39.517Z"
+  },
+  {
+    "userId": "usr-admin-01",
+    "targetRole": "admin",
+    "title": "Booking Baru Masuk! ⚽",
+    "message": "Pesanan #BKG-20260825-927 dari Admin Arena Hub (Lapangan 1 - Rumput Sintetis Pro, 2026-08-25 slot 07:00 - 08:00). Menunggu verifikasi pembayaran.",
+    "type": "booking_created",
+    "bookingId": "BKG-20260825-927",
+    "id": "notif-mt8tmd2e-213",
+    "isRead": true,
+    "createdAt": "2026-08-25T15:29:39.494Z"
+  }
+]

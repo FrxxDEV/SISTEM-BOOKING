@@ -1,1 +1,31 @@
-[]
+[
+  {
+    "fieldId": "fld-001",
+    "fieldName": "Lapangan 1 - Rumput Sintetis Pro",
+    "userId": "usr-admin-01",
+    "customerName": "Admin Arena Hub",
+    "customerEmail": "admin@futsalhub.id",
+    "customerPhone": "081234567890",
+    "teamName": "Gurinjay",
+    "date": "2026-08-25",
+    "timeSlots": [
+      "07:00 - 08:00"
+    ],
+    "durationHours": 1,
+    "pricePerHour": 180000,
+    "totalPrice": 180000,
+    "paymentType": "full",
+    "paidAmount": 180000,
+    "paymentStatus": "paid",
+    "bookingStatus": "approved",
+    "paymentProof": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=500&auto=format&fit=crop&q=80",
+    "notes": "",
+    "adminNotes": "Disetujui instan oleh Admin.",
+    "id": "BKG-20260825-927",
+    "qrCode": "QR-BKG-20260825-927-VERIFIED",
+    "createdAt": "2026-08-25T15:29:39.487Z",
+    "reminderSent": true,
+    "reminderSentAt": "2026-08-25T15:30:33.418Z",
+    "reminderWhatsAppUrl": "https://wa.me/6281234567890?text=%E2%9A%BD%20*PENGINGAT%20PERTANDINGAN%20FUTSAL%20-%20ARENA%20HUB*%20%E2%9A%BD%0AHalo%20*Admin%20Arena%20Hub*%20(*Gurinjay*)%2C%0A%0AIni%20adalah%20pengingat%20otomatis%20bahwa%20jadwal%20sewa%20lapangan%20Anda%20akan%20dimulai%20dalam%20*2%20jam%20ke%20depan*.%20Mohon%20persiapkan%20tim%20Anda!%0A%0A%F0%9F%93%8B%20*Rincian%20Jadwal%3A*%0A%F0%9F%8F%9F%EF%B8%8F%20*Lapangan%3A*%20Lapangan%201%20-%20Rumput%20Sintetis%20Pro%0A%F0%9F%93%85%20*Tanggal%3A*%202026-08-25%0A%E2%8F%B0%20*Waktu%3A*%2007%3A00%20-%2008%3A00%0A%E2%8F%B3%20*Durasi%3A*%201%20Jam%0A%F0%9F%8E%AB%20*Kode%20Booking%3A*%20BKG-20260825-927%0A%F0%9F%93%B1%20*Status%20Tiket%3A*%20QR-BKG-20260825-927-VERIFIED%0A%0A%F0%9F%93%8D%20*Lokasi%3A*%20Arena%20Futsal%20Hub%20-%20Kompleks%20Olahraga%20Utama%2C%20Jl.%20Stadion%20No.%2088%0A%E2%9A%A0%EF%B8%8F%20*Ketentuan%3A*%20Harap%20tiba%20di%20lokasi%20minimal%2015%20menit%20sebelum%20kick-off%20dan%20tunjukkan%20tiket%20digital%20QR%20kepada%20petugas%20kasir.%0A%0ASelamat%20bertanding%20%26%20junjung%20tinggi%20sportivitas!%20%F0%9F%8F%86"
+  }
+]
